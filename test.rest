@@ -8,3 +8,7 @@ Content-Type: application/json
   "name": "Laptop",
   "price": 1200
 }
+
+###
+GET http://localhost:3000/cart-items
+Origin: http://localhost:5173
