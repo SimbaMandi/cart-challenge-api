@@ -15,4 +15,6 @@ model CartItem {
   id    Int    @id @default(autoincrement())
   name  String
   price Int
+
+  @@map("cart_items")
 }
