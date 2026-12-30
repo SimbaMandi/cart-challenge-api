@@ -12,3 +12,9 @@ Content-Type: application/json
 ###
 GET http://localhost:3000/cart-items
 Origin: http://localhost:5173
+
+###
+DELETE http://localhost:3000/cart-items
+
+###
+GET http://localhost:3000/cart-items
